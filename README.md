@@ -18,9 +18,10 @@ My objective is to join a Security Operations Centre (SOC) as a Tier 1 Analyst o
 ## Skills
 
 #Cybersecurity Projects
-| Skill | Associated Project |
-|---|---|
-| SIEM monitoring, SPL and log correlation | [Splunk SOC Investigations](#splunk-soc-investigations) |
+| Project | Primary Classification |Skill Demonstrated|Lab|
+|---|---|---|
+
+| SIEM monitoring, SPL and log correlation | [Splunk SOC Investigations](#splunk-soc-investigations) |<a href="https://google.com">Detection Lab</a>|
 | Network traffic analysis and IDS alert triage | [Splunk SOC Investigations](#splunk-soc-investigations) |
 | Multi-source incident investigation and timeline reconstruction | [Operation Obsidian Fang](#operation-obsidian-fang) |
 | Endpoint telemetry and suspicious PowerShell analysis | [The Phishing Workstation](#the-phishing-workstation) |
@@ -34,10 +35,11 @@ My objective is to join a Security Operations Centre (SOC) as a Tier 1 Analyst o
 | MITRE ATT&CK mapping and incident reporting | [Operation Obsidian Fang](#operation-obsidian-fang), [Operation Typosquat](#operation-typosquat) |
 
 #AWS Cloud Projects
-| Skill | Associated Project |
-|---|---|
-|Get Hands on with Cloud Networking| |
-|Creating a Private Subnet||
+| Project | Primary Classification | Skill Demonstrated |Lab |
+|---|---|---|
+
+|Get Hands on with Cloud Networking| Cloud Engineering | Cloud networking fundamentals, AWS infrastructure |Lab|
+|Creating a Private Subnet| Both – Engineering & Cybersecurity | Network isolation, subnetting, network segmentation | Lab |
 |Build a Virtual Private Cloud||
 |Launching VPC Resources||
 |Testing Virtual Private Cloud Connectivity||
