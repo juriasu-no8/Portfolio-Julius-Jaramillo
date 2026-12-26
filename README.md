@@ -17,6 +17,7 @@ My objective is to join a Security Operations Centre (SOC) as a Tier 1 Analyst o
 
 ## Skills
 
+#Cybersecurity Projects
 | Skill | Associated Project |
 |---|---|
 | SIEM monitoring, SPL and log correlation | [Splunk SOC Investigations](#splunk-soc-investigations) |
@@ -32,6 +33,20 @@ My objective is to join a Security Operations Centre (SOC) as a Tier 1 Analyst o
 | VPC networking, segmentation and connectivity testing | [AWS Cloud Networking Projects](#aws-cloud-networking-projects) |
 | MITRE ATT&CK mapping and incident reporting | [Operation Obsidian Fang](#operation-obsidian-fang), [Operation Typosquat](#operation-typosquat) |
 
+#AWS Cloud Projects
+| Skill | Associated Project |
+|---|---|
+|Get Hands on with Cloud Networking| |
+|Creating a Private Subnet||
+|Build a Virtual Private Cloud||
+|Launching VPC Resources||
+|Testing Virtual Private Cloud Connectivity||
+|Virtual Private Cloud Peering||
+|Virtual Private Cloud Traffic Flow  and Security ||
+|Encrypt Data with AWS KMS||
+|Build Security Monitoring Systems||
+|Secure Secret with Secrets Manager||
+|Cloud Security with AWS IAM||
 ## Tools
 
 ### Network
