@@ -17,38 +17,37 @@ My objective is to join a Security Operations Centre (SOC) as a Tier 1 Analyst o
 
 ## Skills
 
-#Cybersecurity Projects
-| Project | Primary Classification |Skill Demonstrated|Lab|
-|---|---|---|
 
+#Cybersecurity Projects
+| Project | Primary Classification | Skill Demonstrated |Lab |
+|---|---|---|---|
 | SIEM monitoring, SPL and log correlation | [Splunk SOC Investigations](#splunk-soc-investigations) |<a href="https://google.com">Detection Lab</a>|
-| Network traffic analysis and IDS alert triage | [Splunk SOC Investigations](#splunk-soc-investigations) |
-| Multi-source incident investigation and timeline reconstruction | [Operation Obsidian Fang](#operation-obsidian-fang) |
-| Endpoint telemetry and suspicious PowerShell analysis | [The Phishing Workstation](#the-phishing-workstation) |
-| Email header analysis, phishing triage and IOC enrichment | [Operation Typosquat](#operation-typosquat) |
-| Malware behaviour and persistence analysis | [Malware Analysis Labs](#malware-analysis-labs) |
-| AWS CloudTrail analysis and cloud incident response | [Project Solstice](#project-solstice) |
-| Vulnerability scanning, CVE/CVSS prioritisation and remediation | [Harbourline Freight](#harbourline-freight) |
-| SIEM deployment, dashboards and detection rules | [Azure with Microsoft Sentinel](#azure-with-microsoft-sentinel) |
-| IAM, least privilege, encryption and secrets management | [AWS Cloud Security Projects](#aws-cloud-security-projects) |
-| VPC networking, segmentation and connectivity testing | [AWS Cloud Networking Projects](#aws-cloud-networking-projects) |
-| MITRE ATT&CK mapping and incident reporting | [Operation Obsidian Fang](#operation-obsidian-fang), [Operation Typosquat](#operation-typosquat) |
+| Network traffic analysis and IDS alert triage | [Splunk SOC Investigations](#splunk-soc-investigations) ||
+| Multi-source incident investigation and timeline reconstruction | [Operation Obsidian Fang](#operation-obsidian-fang) ||
+| Endpoint telemetry and suspicious PowerShell analysis | [The Phishing Workstation](#the-phishing-workstation) ||
+| Email header analysis, phishing triage and IOC enrichment | [Operation Typosquat](#operation-typosquat) ||
+| Malware behaviour and persistence analysis | [Malware Analysis Labs](#malware-analysis-labs) ||
+| AWS CloudTrail analysis and cloud incident response | [Project Solstice](#project-solstice) ||
+| Vulnerability scanning, CVE/CVSS prioritisation and remediation | [Harbourline Freight](#harbourline-freight) ||
+| SIEM deployment, dashboards and detection rules | [Azure with Microsoft Sentinel](#azure-with-microsoft-sentinel) ||
+| IAM, least privilege, encryption and secrets management | [AWS Cloud Security Projects](#aws-cloud-security-projects) ||
+| VPC networking, segmentation and connectivity testing | [AWS Cloud Networking Projects](#aws-cloud-networking-projects) ||
+| MITRE ATT&CK mapping and incident reporting | [Operation Obsidian Fang](#operation-obsidian-fang), [Operation Typosquat](#operation-typosquat) ||
 
 #AWS Cloud Projects
-| Project | Primary Classification | Skill Demonstrated |Lab |
-|---|---|---|
-
+| Project | Primary Classification | Skill Demonstrated | Lab |
+|---|---|--|---|
 |Get Hands on with Cloud Networking| Cloud Engineering | Cloud networking fundamentals, AWS infrastructure |Lab|
 |Creating a Private Subnet| Both – Engineering & Cybersecurity | Network isolation, subnetting, network segmentation | Lab |
-|Build a Virtual Private Cloud||
+|Build a Virtual Private Cloud|||
 |Launching VPC Resources||
-|Testing Virtual Private Cloud Connectivity||
-|Virtual Private Cloud Peering||
-|Virtual Private Cloud Traffic Flow  and Security ||
-|Encrypt Data with AWS KMS||
-|Build Security Monitoring Systems||
-|Secure Secret with Secrets Manager||
-|Cloud Security with AWS IAM||
+|Testing Virtual Private Cloud Connectivity|||
+|Virtual Private Cloud Peering|||
+|Virtual Private Cloud Traffic Flow  and Security |||
+|Encrypt Data with AWS KMS|||
+|Build Security Monitoring Systems|||
+|Secure Secret with Secrets Manager|||
+|Cloud Security with AWS IAM|||
 ## Tools
 
 ### Network
