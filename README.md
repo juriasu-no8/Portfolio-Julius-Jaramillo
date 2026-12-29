@@ -49,7 +49,7 @@ I bring hands-on lab practice in Splunk and Microsoft Sentinel, along with the c
 
 | Project / Lab | Primary classification | Skill demonstrated | Type of lab |
 |---|---|---|---|
-|  <a href="https://google.com">Build a Security Monitoring System</a> | Detection and monitoring engineering | Building and troubleshooting an email alert for access to a stored secret | Monitoring and alerting build |
+|  <a href="https://github.com/juriasu-no8/AWS-Labs---Build-a-Security-Monitoring-System/blob/main/README.md">Build a Security Monitoring System</a> | Detection and monitoring engineering | Building and troubleshooting an email alert for access to a stored secret | Monitoring and alerting build |
 | **Cloud Security with AWS IAM** | Identity and access management | Writing and testing a least-privilege policy that separates development from production | Access control build |
 | **Encrypt Data with AWS KMS** | Data protection | Encrypting a DynamoDB database with a customer-managed key and testing that access is denied without it | Encryption build |
 | **Secure Secrets with Secrets Manager** | Data protection and application security | Moving hardcoded credentials into a vault and removing them from Git history | Secrets management build |
