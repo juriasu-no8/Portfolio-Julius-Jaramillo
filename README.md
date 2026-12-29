@@ -7,47 +7,58 @@
 
 Based in Melbourne, Victoria, Australia.
 
-I am a Bachelor of Information Technology (Cybersecurity) graduate from Whitireia and WelTec, New Zealand, with practical experience in security operations, threat detection, incident investigation, vulnerability management and cloud security.
+Cybersecurity Analyst | Security operations, incident investigation and cloud security
 
-Through CyberXcel's structured applied cybersecurity program, I have investigated and documented 17 simulated security incidents involving phishing, malware, suspicious endpoint activity, cloud compromise and web attacks. My previous healthcare and customer-facing experience has strengthened my analytical thinking, communication, confidentiality, documentation and escalation skills.
+I am a cybersecurity graduate and AWS Certified Cloud Practitioner based in Melbourne, Australia. I investigate security alerts, work out what happened, and explain it clearly to both technical and non-technical readers.
+
+Through CyberXcel's structured applied program, I have investigated and documented 12 simulated security incidents covering phishing, malware, suspicious endpoint activity, cloud compromise and web attacks. In my labs, I use Splunk to trace attacks across web, endpoint and network logs, write detection rules in Microsoft Sentinel, and build access controls, encryption and monitoring in AWS.
+
+Before moving into cybersecurity, I spent nearly four years as a healthcare assistant in a 484-bed hospital. That work taught me to notice changes early, document accurately, protect confidential information and escalate concerns quickly, which are the same habits a security operations team relies on.
+
+Open to: SOC Analyst, Junior Security Analyst and related entry-level roles, including shift work.
 
 ## Objective
 
-My objective is to join a Security Operations Centre (SOC) as a Tier 1 Analyst or Junior Cybersecurity Analyst, contributing to alert triage, SIEM monitoring, threat detection, incident response and security reporting while continuing to develop my capabilities in endpoint and cloud security.
+I am seeking a Tier 1 SOC Analyst or Junior Cybersecurity Analyst role where I can monitor SIEM alerts, separate real threats from false positives, and escalate incidents with clear, well-documented evidence.
+
+I bring hands-on lab practice in Splunk and Microsoft Sentinel, along with the calm judgement and accurate handovers I developed in a busy hospital. My next goal is to deepen my skills in endpoint detection and cloud security. I am available for rotating shifts, nights and weekends.
 
 ## Skills
 
 
 #Cybersecurity Projects
-| Project | Primary Classification | Skill Demonstrated |Lab |
+
+| Project / Lab | Primary classification | Skill demonstrated | Type of lab |
 |---|---|---|---|
-| SIEM monitoring, SPL and log correlation | [Splunk SOC Investigations](#splunk-soc-investigations) |<a href="https://google.com">Detection Lab</a>|
-| Network traffic analysis and IDS alert triage | [Splunk SOC Investigations](#splunk-soc-investigations) ||
-| Multi-source incident investigation and timeline reconstruction | [Operation Obsidian Fang](#operation-obsidian-fang) ||
-| Endpoint telemetry and suspicious PowerShell analysis | [The Phishing Workstation](#the-phishing-workstation) ||
-| Email header analysis, phishing triage and IOC enrichment | [Operation Typosquat](#operation-typosquat) ||
-| Malware behaviour and persistence analysis | [Malware Analysis Labs](#malware-analysis-labs) ||
-| AWS CloudTrail analysis and cloud incident response | [Project Solstice](#project-solstice) ||
-| Vulnerability scanning, CVE/CVSS prioritisation and remediation | [Harbourline Freight](#harbourline-freight) ||
-| SIEM deployment, dashboards and detection rules | [Azure with Microsoft Sentinel](#azure-with-microsoft-sentinel) ||
-| IAM, least privilege, encryption and secrets management | [AWS Cloud Security Projects](#aws-cloud-security-projects) ||
-| VPC networking, segmentation and connectivity testing | [AWS Cloud Networking Projects](#aws-cloud-networking-projects) ||
-| MITRE ATT&CK mapping and incident reporting | [Operation Obsidian Fang](#operation-obsidian-fang), [Operation Typosquat](#operation-typosquat) ||
+| **Storefront Login Storm** | SOC and SIEM | Detecting a scripted login attack in web logs (1,505 requests from one IP, 1 success response) | Splunk log investigation |
+| **The Scanner Sweep** | SOC and SIEM | Identifying a Nikto web scan from 1,849 "404" requests | Splunk log investigation |
+| **The Midnight Port Scan** | SOC and SIEM | Triaging 57 IDS alerts, recognising signs of Nmap and spotting a misleading alert name | Alert triage |
+| **Splunk Investigation 2** | SOC and SIEM | Finding the source, target and start time of an Acunetix vulnerability scan | Firewall log investigation |
+| **Splunk Investigation 4** | SOC and SIEM | Reviewing IDS and firewall alerts in a dashboard, and investigating a phpinfo probe | Dashboard and alert investigation |
+| **Splunk Investigation 3** | Incident response | Identifying Cerber malware by correlating a file hash with endpoint and network logs | Endpoint malware investigation |
+| **The Phishing Workstation** | Incident response | Tracing an infection from Word to PowerShell to payload, and decoding the PowerShell command | Endpoint investigation |
+| **Project Solstice: AWS Coin-Mining** | Incident response | Tracing a simulated $4,800 AWS bill to a compromised contractor access key | Cloud incident investigation |
+| **Operation Obsidian Fang** | Incident response | Reconstructing a full attack, from web shell to data theft, and writing a manager's summary | Capstone investigation |
+| **Operation Typosquat** | Email security and phishing | Analysing a fake vendor email, its lookalike domain and its attachment, then recommending controls | Phishing investigation |
+| **Challenge 1: Remcos RAT** | Malware analysis | Extracting the command server, persistence method and configuration of a remote access trojan | Sandbox analysis and report |
+| **Challenge 2: The Sandbox Showed Nothing** | Malware analysis | Finding process injection in a fake 7-Zip installer despite no network alerts | Sandbox analysis and escalation decision |
+| **Azure with Sentinel** | Detection engineering | Connecting log sources and writing KQL rules for brute force, suspicious sign-ins and impossible travel | Cloud SIEM build |
+| **Vulnerability Management: Harbourline Freight** | Vulnerability management and GRC | Reviewing 119 findings, spotting scan gaps (40 of 44 hosts covered) and prioritising fixes | Vulnerability assessment and risk report |
 
 #AWS Cloud Projects
-| Project | Primary Classification | Skill Demonstrated | Lab |
-|---|---|--|---|
-|Get Hands on with Cloud Networking| Cloud Engineering | Cloud networking fundamentals, AWS infrastructure |Lab|
-|Creating a Private Subnet| Both – Engineering & Cybersecurity | Network isolation, subnetting, network segmentation | Lab |
-|Build a Virtual Private Cloud|||
-|Launching VPC Resources||
-|Testing Virtual Private Cloud Connectivity|||
-|Virtual Private Cloud Peering|||
-|Virtual Private Cloud Traffic Flow  and Security |||
-|Encrypt Data with AWS KMS|||
-|Build Security Monitoring Systems|||
-|Secure Secret with Secrets Manager|||
-|Cloud Security with AWS IAM|||
+
+| Project / Lab | Primary classification | Skill demonstrated | Type of lab |
+|---|---|---|---|
+| **Build a Security Monitoring System** | Detection and monitoring engineering | Building and troubleshooting an email alert for access to a stored secret | Monitoring and alerting build |
+| **Cloud Security with AWS IAM** | Identity and access management | Writing and testing a least-privilege policy that separates development from production | Access control build |
+| **Encrypt Data with AWS KMS** | Data protection | Encrypting a DynamoDB database with a customer-managed key and testing that access is denied without it | Encryption build |
+| **Secure Secrets with Secrets Manager** | Data protection and application security | Moving hardcoded credentials into a vault and removing them from Git history | Secrets management build |
+| **VPC Traffic Flow and Security** | Cloud network administration | Configuring route tables, security groups and network ACLs | Network security configuration |
+| **Creating a Private Subnet** | Cloud network administration | Separating internal resources from internet-facing ones | Network segmentation build |
+| **Launching VPC Resources** | Cloud network administration | Launching public and private servers, with the private one accepting traffic only from the public one | Server deployment |
+| **Testing VPC Connectivity** | Cloud network administration | Diagnosing and fixing blocked SSH and ping traffic | Network troubleshooting |
+| **VPC Peering** | Cloud network administration | Connecting two private networks and fixing addressing and firewall problems | Network build and troubleshooting |
+
 ## Tools
 
 ### Network
