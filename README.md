@@ -50,14 +50,14 @@ I bring hands-on lab practice in Splunk and Microsoft Sentinel, along with the c
 | Project / Lab | Primary classification | Skill demonstrated | Type of lab |
 |---|---|---|---|
 |  <a href="https://github.com/juriasu-no8/AWS-Labs---Build-a-Security-Monitoring-System/blob/main/README.md">Build a Security Monitoring System</a> | Detection and monitoring engineering | Building and troubleshooting an email alert for access to a stored secret | Monitoring and alerting build |
-| **Cloud Security with AWS IAM** | Identity and access management | Writing and testing a least-privilege policy that separates development from production | Access control build |
-| **Encrypt Data with AWS KMS** | Data protection | Encrypting a DynamoDB database with a customer-managed key and testing that access is denied without it | Encryption build |
-| **Secure Secrets with Secrets Manager** | Data protection and application security | Moving hardcoded credentials into a vault and removing them from Git history | Secrets management build |
-| **VPC Traffic Flow and Security** | Cloud network administration | Configuring route tables, security groups and network ACLs | Network security configuration |
-| **Creating a Private Subnet** | Cloud network administration | Separating internal resources from internet-facing ones | Network segmentation build |
-| **Launching VPC Resources** | Cloud network administration | Launching public and private servers, with the private one accepting traffic only from the public one | Server deployment |
-| **Testing VPC Connectivity** | Cloud network administration | Diagnosing and fixing blocked SSH and ping traffic | Network troubleshooting |
-| **VPC Peering** | Cloud network administration | Connecting two private networks and fixing addressing and firewall problems | Network build and troubleshooting |
+|  <a href="https://google.com](https://github.com/juriasu-no8/AWS-Labs---Cloud-Security-with-AWS-IAM/blob/main/README.md">Cloud Security with AWS IAM</a> | Identity and access management | Writing and testing a least-privilege policy that separates development from production | Access control build |
+|  <a href=""Encrypt Data with AWS KMS</a> | Data protection | Encrypting a DynamoDB database with a customer-managed key and testing that access is denied without it | Encryption build |
+| <a href=""Secure Secrets with Secrets Manager</a> | Data protection and application security | Moving hardcoded credentials into a vault and removing them from Git history | Secrets management build |
+| <a href=""VPC Traffic Flow and Security</a> | Cloud network administration | Configuring route tables, security groups and network ACLs | Network security configuration |
+| <a href=""Creating a Private Subnet</a> | Cloud network administration | Separating internal resources from internet-facing ones | Network segmentation build |
+| <a href=""Launching VPC Resources</a> | Cloud network administration | Launching public and private servers, with the private one accepting traffic only from the public one | Server deployment |
+| <a href=""Testing VPC Connectivity</a> | Cloud network administration | Diagnosing and fixing blocked SSH and ping traffic | Network troubleshooting |
+| <a href=""VPC Peering</a> | Cloud network administration | Connecting two private networks and fixing addressing and firewall problems | Network build and troubleshooting |
 
 ## Tools
 
